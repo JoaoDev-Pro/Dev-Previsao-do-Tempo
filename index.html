@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="scripts.js"></script>
+    <title>Dev Previsão</title>
+    <link rel="icon" href="./img/atmospheric.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@1,300&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para os ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container-big">
+
+        <input class="input-cidade" placeholder="Digite a cidade...">
+        <button onclick="cliqueiNoBotao()">
+            <img class="search"
+                src="https://marketplace.canva.com/LLr8M/MAD4NGLLr8M/1/tl/canva-magnify-MAD4NGLLr8M.png">
+        </button>
+
+        <div class="container-small">
+            <h2 class="cidade">Tempo em Fortaleza</h2>
+            <p class="temperature">35°C</p>
+
+            <div class="caixa-menor">
+                <img class="icone" src="https://openweathermap.org/img/wn/10d@2x.png" alt="nuvem">
+                <p class="description">Nuvens dispersas</p>
+            </div>
+
+            <!-- Cards de informações -->
+            <div class="info-cards">
+                <div class="card-info">
+                    <i class="fa-solid fa-droplet"></i>
+                    <p class="umidade">Umidade: 70%</p>
+                </div>
+
+                <div class="card-info">
+                    <i class="fa-solid fa-temperature-three-quarters"></i>
+                    <p class="sensacao">Sensação: --°C</p>
+                </div>
+
+                <div class="card-info">
+                    <i class="fa-solid fa-wind"></i>
+                    <p class="vento">Vento: -- km/h</p>
+                </div>
+
+                <div class="card-info">
+                    <i class="fa-solid fa-clock"></i>
+                    <p class="horario">Horário local: --:--</p>
+                </div>
+            </div>
+        </div>
+        <!-- Rodapé -->
+        <footer>
+            <p>© 2025 - Todos os direitos reservados | Feito por
+                <a href="https://github.com/JoaoDev-Pro" target="_blank">João Victor</a>
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

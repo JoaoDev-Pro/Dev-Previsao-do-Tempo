@@ -1,0 +1,228 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-image: url(./img/fortaleza.webp);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Container principal */
+.container-big {
+    background: rgba(15, 14, 14, 0.8);
+    width: 95%;
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+        rgba(0, 0, 0, 0.12) 0px -12px 30px,
+        rgba(0, 0, 0, 0.12) 0px 4px 6px,
+        rgba(0, 0, 0, 0.17) 0px 12px 13px,
+        rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+/* Input e botão */
+.input-cidade {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 24px;
+    font-size: 1rem;
+    background-color: rgba(124, 124, 124, 0.17);
+    color: #F7F7F7;
+    width: calc(100% - 60px);
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgba(124, 124, 124, 0.17);
+    float: right;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #C9CDCF;
+}
+
+button img.search {
+    width: 60%;
+    height: auto;
+}
+
+/* Container do clima */
+.container-small {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Caixa do ícone */
+.caixa-menor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.icone {
+    width: 80px;
+    height: auto;
+}
+
+/* Textos */
+h2 {
+    color: #F7F7F7;
+    font-size: clamp(18px, 5vw, 28px);
+}
+
+.temperature {
+    color: #F7F7F7;
+    font-size: clamp(24px, 6vw, 35px);
+    margin-top: 20px;
+}
+
+.description {
+    color: #F7F7F7;
+    text-transform: capitalize;
+    margin-left: 10px;
+    margin-top: 15px;
+}
+
+/* Cards de informações */
+.info-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* duas colunas */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Cada card */
+.card-info {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px); /* efeito vidro fosco */
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    color: #F7F7F7;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, background 0.2s ease;
+    cursor: pointer;
+}
+
+/* Efeito hover */
+.card-info:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Ícones */
+.card-info i {
+    font-size: 1.2rem;
+    color: #4db8ff;
+}
+
+/* Media Queries - tablets e celulares */
+@media (max-width: 768px) {
+    .container-big {
+        width: 90%;
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    .input-cidade {
+        font-size: 0.9rem;
+        width: calc(100% - 60px);
+    }
+
+    button {
+        width: 45px;
+        height: 45px;
+    }
+
+    .icone {
+        width: 70px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-big {
+        width: 95%;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .temperature {
+        font-size: 24px;
+    }
+
+    .caixa-menor {
+        flex-direction: column;
+    }
+
+    .description {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    input {
+        font-size: 0.85rem;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Cards em coluna no mobile */
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    color: #F7F7F7;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+footer a {
+    color: #4db8ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
